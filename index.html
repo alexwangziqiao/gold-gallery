@@ -170,9 +170,10 @@ h1,h1.long{font-size:min(9.7vw,5.6vh)}
 /* Keep the disclosure under the model, clear of the film lettering. */
 body{--ax:70%;--ay:46%;--diam:min(72vh,46vw)}
 main #view{height:89%;top:var(--ay);left:var(--ax)}
-main #note{position:absolute;left:var(--ax);top:calc(var(--ay) + var(--diam) / 2 + 3.4vh);bottom:auto;transform:translate(-50%,-50%);width:54%;text-align:center;white-space:nowrap;font:400 min(2.35vw,clamp(14px,min(1.26vw,2.3vh),24px))/1.45 "PingFang SC","Microsoft YaHei",sans-serif;color:#f4d5b9;pointer-events:none}
+main #note{position:absolute;left:var(--ax);top:calc(var(--ay) + var(--diam) / 2 + 3.4vh);bottom:auto;transform:translate(-50%,-50%);width:54%;text-align:center;white-space:nowrap;font:300 min(2.35vw,clamp(14px,min(1.26vw,2.3vh),24px))/1.45 "PingFang SC","Microsoft YaHei",sans-serif;pointer-events:none}
 footer .nav{justify-content:center;width:45.43%;gap:clamp(12px,1.5vw,30px)}
-#book article small{font-size:clamp(13px,3.55vw,18px);color:#f4d5b9;text-align:center}
+#book article small{font-size:clamp(13px,3.55vw,18px);text-align:center}
+main #note,#book article small{font-weight:300;font-synthesis:none;-webkit-font-smoothing:antialiased;color:rgba(244,213,185,.76)}
 @media(max-aspect-ratio:11/10){
  body{--ay:23%;--ax:50%;--diam:min(40vh,84vw);--diam:min(40dvh,84vw)}
  main #view{height:42%}
